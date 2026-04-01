@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CYBORG\\AdvancedPipeline\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD54CED3-6993-C9C9-F67D-A7B44FE86786}|src\\AdvancedCalculatorApp\\AdvancedCalculatorApp.csproj|c:\\users\\cyborg\\advancedpipeline\\src\\advancedcalculatorapp\\advancedcalculatorapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DD54CED3-6993-C9C9-F67D-A7B44FE86786}|src\\AdvancedCalculatorApp\\AdvancedCalculatorApp.csproj|solutionrelative:src\\advancedcalculatorapp\\advancedcalculatorapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD54CED3-6993-C9C9-F67D-A7B44FE86786}|src\\AdvancedCalculatorApp\\AdvancedCalculatorApp.csproj|c:\\users\\cyborg\\advancedpipeline\\src\\advancedcalculatorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD54CED3-6993-C9C9-F67D-A7B44FE86786}|src\\AdvancedCalculatorApp\\AdvancedCalculatorApp.csproj|solutionrelative:src\\advancedcalculatorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F96AF6D-85EC-3400-560E-D3E424262C77}|src\\AdvancedCalculator\\AdvancedCalculator.csproj|c:\\users\\cyborg\\advancedpipeline\\src\\advancedcalculator\\statisticscalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F96AF6D-85EC-3400-560E-D3E424262C77}|src\\AdvancedCalculator\\AdvancedCalculator.csproj|solutionrelative:src\\advancedcalculator\\statisticscalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D10CD0F-A6EE-4318-C4C3-44C2C9FE0C92}|tests\\AdvancedCalculator.Tests\\AdvancedCalculator.Tests.csproj|c:\\users\\cyborg\\advancedpipeline\\tests\\advancedcalculator.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D10CD0F-A6EE-4318-C4C3-44C2C9FE0C92}|tests\\AdvancedCalculator.Tests\\AdvancedCalculator.Tests.csproj|solutionrelative:tests\\advancedcalculator.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\CYBORG\\AdvancedPipeline\\tests\\AdvancedCalculator.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "tests\\AdvancedCalculator.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\CYBORG\\AdvancedPipeline\\tests\\AdvancedCalculator.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "tests\\AdvancedCalculator.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T09:51:23.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdvancedCalculatorApp",
+              "DocumentMoniker": "C:\\Users\\CYBORG\\AdvancedPipeline\\src\\AdvancedCalculatorApp\\AdvancedCalculatorApp.csproj",
+              "RelativeDocumentMoniker": "src\\AdvancedCalculatorApp\\AdvancedCalculatorApp.csproj",
+              "ToolTip": "C:\\Users\\CYBORG\\AdvancedPipeline\\src\\AdvancedCalculatorApp\\AdvancedCalculatorApp.csproj",
+              "RelativeToolTip": "src\\AdvancedCalculatorApp\\AdvancedCalculatorApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-01T09:48:22.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CYBORG\\AdvancedPipeline\\src\\AdvancedCalculatorApp\\Program.cs",
+              "RelativeDocumentMoniker": "src\\AdvancedCalculatorApp\\Program.cs",
+              "ToolTip": "C:\\Users\\CYBORG\\AdvancedPipeline\\src\\AdvancedCalculatorApp\\Program.cs",
+              "RelativeToolTip": "src\\AdvancedCalculatorApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T09:43:34.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StatisticsCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\CYBORG\\AdvancedPipeline\\src\\AdvancedCalculator\\StatisticsCalculator.cs",
+              "RelativeDocumentMoniker": "src\\AdvancedCalculator\\StatisticsCalculator.cs",
+              "ToolTip": "C:\\Users\\CYBORG\\AdvancedPipeline\\src\\AdvancedCalculator\\StatisticsCalculator.cs",
+              "RelativeToolTip": "src\\AdvancedCalculator\\StatisticsCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T09:37:20.852Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
